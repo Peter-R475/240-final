@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { Heart, LoaderCircle, Utensils } from 'lucide-react';
 import { Button, buttonVariants } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import { saveButtonClass } from '@/lib/save-button';
 import { useRandomMeal } from '../hooks/useRandomMeal';
 import { useCollectionStore } from '../store/useCollectionStore';
 import { extractIngredients } from '../types/meal';
@@ -63,12 +64,7 @@ export function RandomPage() {
                                         variant="outline"
                                         aria-pressed={isSaved}
                                         onClick={() => toggleSave(face.idMeal)}
-                                        className={cn(
-                                            'h-9 rounded-full border-destructive px-4',
-                                            isSaved
-                                                ? 'bg-destructive text-white hover:bg-destructive/90 hover:text-white aria-pressed:bg-destructive aria-pressed:text-white'
-                                                : 'text-destructive hover:bg-destructive hover:text-white'
-                                        )}
+                                        className={saveButtonClass(isSaved)}
                                     >
                                         <Heart className={cn(isSaved && 'fill-current')} aria-hidden="true" />
                                         {isSaved ? 'Saved' : 'Save'}

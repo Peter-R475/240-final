@@ -7,9 +7,13 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* Light only: shadcn and DaisyUI must not disagree about the colour scheme. */
-@plugin "daisyui" {
-    themes: light --default;
+/* The recipe-card frame: a cobalt edge with a second rule inside it. */
+@utility recipe-frame {
+    background: #fff;
+    border: 1.5px solid var(--primary);
+    outline: 1px solid var(--primary);
+    outline-offset: -7px;
+    box-shadow: 0 14px 24px -16px rgb(21 44 119 / 0.55);
 }
 
 @theme inline {
@@ -76,6 +80,10 @@
     }
     html {
         @apply font-sans;
+        color-scheme: light;
+    }
+    button:not(:disabled) {
+        cursor: pointer;
     }
     ::selection {
         background: var(--destructive);

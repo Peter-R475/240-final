@@ -12,9 +12,6 @@ const NAV_ITEMS = [
     { to: '/about', label: 'About', icon: UsersRound },
 ];
 
-/** Routes whose page sits on the cobalt ground. */
-const ENAMEL_ROUTES = ['/collection', '/random', '/about'];
-
 export function RootLayout() {
     const count = useCollectionStore((state) => state.savedIds.length);
     const { pathname } = useLocation();
@@ -32,12 +29,7 @@ export function RootLayout() {
 
     return (
         <MotionConfig reducedMotion="user">
-            <div
-                className={cn(
-                    'flex min-h-screen flex-col pb-24 md:pb-0',
-                    ENAMEL_ROUTES.includes(pathname) ? 'bg-primary' : 'bg-background'
-                )}
-            >
+            <div className="flex min-h-screen flex-col bg-primary pb-24 md:pb-0">
                 <header className="sticky top-0 z-20 px-3 pt-3 pb-1 md:px-5">
                     <nav
                         aria-label="Main"

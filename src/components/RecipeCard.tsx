@@ -12,8 +12,7 @@ interface RecipeCardProps {
     onRemove: () => void;
 }
 
-const FRAME =
-    'flex h-full flex-col border-[1.5px] border-primary bg-white p-4 shadow-[0_14px_24px_-16px_rgb(21_44_119/0.55)] outline-1 -outline-offset-[7px] outline-primary';
+const FRAME = 'recipe-frame flex h-full flex-col p-4';
 
 export function RecipeCard({ query, tilt, onRemove }: RecipeCardProps) {
     const { data: meal, error, isError, fetchStatus, refetch } = query;
