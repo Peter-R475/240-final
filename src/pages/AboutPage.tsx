@@ -23,10 +23,10 @@ export function AboutPage() {
                             <img
                                 src={member.photo}
                                 alt={member.fullName}
-                                className="mt-3 aspect-[4/3] w-full object-cover"
+                                className="mx-auto mt-3 aspect-[4/5] w-full max-w-60 object-cover"
                             />
                         ) : (
-                            <div className="mt-3 grid aspect-[4/3] place-items-center bg-muted text-sm text-muted-foreground">
+                            <div className="mx-auto mt-3 grid aspect-[4/5] w-full max-w-60 place-items-center bg-muted text-sm text-muted-foreground">
                                 รอรูปถ่าย
                             </div>
                         )}

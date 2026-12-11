@@ -10,11 +10,11 @@ export interface TeamMember {
 // TODO: replace every "รอข้อมูล" before submitting.
 export const TEAM: TeamMember[] = [
     {
-        fullName: 'รอข้อมูล (สมาชิกคนที่ 1)',
-        nickname: 'รอข้อมูล',
-        studentId: 'รอข้อมูล',
+        fullName: 'ระพีพัฒน์ วรรณสำราญ',
+        nickname: 'พี',
+        studentId: '1680703947',
         role: 'หน้า Collection, หน้า Random, หน้า About, Navigation และ Theme',
-        photo: null,
+        photo: '/team/member1.jpg',
     },
     {
         fullName: 'รอข้อมูล (สมาชิกคนที่ 2)',
