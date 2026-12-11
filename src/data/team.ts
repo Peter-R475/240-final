@@ -7,7 +7,6 @@ export interface TeamMember {
     photo: string | null;
 }
 
-// TODO: replace every "รอข้อมูล" before submitting.
 export const TEAM: TeamMember[] = [
     {
         fullName: 'ระพีพัฒน์ วรรณสำราญ',
@@ -17,10 +16,10 @@ export const TEAM: TeamMember[] = [
         photo: '/team/member1.jpg',
     },
     {
-        fullName: 'รอข้อมูล (สมาชิกคนที่ 2)',
-        nickname: 'รอข้อมูล',
-        studentId: 'รอข้อมูล',
+        fullName: 'ภัทรพล รอดอุปการ',
+        nickname: 'Big',
+        studentId: '1680704473',
         role: 'หน้า Items, หน้า Detail และการดึงข้อมูลจาก API',
-        photo: null,
+        photo: '/team/member2.jpg',
     },
 ];
